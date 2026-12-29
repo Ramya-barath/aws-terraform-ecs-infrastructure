@@ -25,7 +25,7 @@ variable "vpc_cidr" {
 variable "ecr_repository_name" {
   description = "Existing ECR repository"
   type        = string
-  default     = "ecrwebsitereg"
+  default     = "terraform-prj"
 }
 
 variable "image_tag" {
